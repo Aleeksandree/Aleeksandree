@@ -37,11 +37,19 @@ Building modern, responsive and user-friendly web applications.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aleeksandree&show_icons=true&theme=github_dark&hide_border=true" />
+<img src="https://githubcard.com/Aleeksandree.svg" width="100%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aleeksandree&layout=compact&theme=github_dark&hide_border=true" />
+</div>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aleeksandree&theme=github-dark&hide_border=true" />
+---
+
+### 🔗 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Aleeksandree">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
